@@ -116,7 +116,7 @@ These scripts:
 ## 👥 Team Members
 - Harsha Chathuranga
 - Janudi Dissanayake
-- Tharunimi Kodithuwakku
+- Tharumini Kodithuwakku
 - Sadun Magammana
 - Asiri Pathirana
 - Pramodth Pereara
